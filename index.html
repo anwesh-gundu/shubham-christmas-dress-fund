@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Help Shubham Buy a Christmas Dress</title>
-  <meta name="description" content="Official unofficial Christmas dress emergency fund for Shubham." />
+  <title>Help Shubham Buy a Christmas Party Dress</title>
+  <meta name="description" content="Pool money for Shubham's men's Christmas party dress. Max donation $5." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f6f3ee;
-      --ink: #1c1917;
-      --muted: #57534e;
-      --card: #ffffff;
-      --green: #02a95c;
-      --green-dark: #028a4c;
       --red: #c41e3a;
-      --gold: #d4a017;
-      --border: #e7e5e4;
-      --shadow: 0 12px 40px rgba(28, 25, 23, 0.08);
+      --red-dark: #9e1830;
+      --green: #0b6b3a;
+      --green-bright: #168a4c;
+      --white: #ffffff;
+      --snow: #f7faf8;
+      --ink: #14231a;
+      --muted: #4a5c52;
+      --border: #d7e3db;
+      --shadow: 0 14px 40px rgba(20, 35, 26, 0.12);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -27,9 +27,9 @@
     body {
       font-family: "DM Sans", system-ui, sans-serif;
       background:
-        radial-gradient(circle at 12% 8%, rgba(196, 30, 58, 0.08), transparent 35%),
-        radial-gradient(circle at 90% 0%, rgba(2, 169, 92, 0.1), transparent 30%),
-        linear-gradient(180deg, #fff 0%, var(--bg) 220px);
+        radial-gradient(circle at 10% 0%, rgba(196, 30, 58, 0.14), transparent 34%),
+        radial-gradient(circle at 92% 8%, rgba(11, 107, 58, 0.14), transparent 32%),
+        linear-gradient(180deg, var(--white) 0%, var(--snow) 100%);
       color: var(--ink);
       min-height: 100vh;
       line-height: 1.5;
@@ -57,7 +57,7 @@
       width: 28px;
       height: 28px;
       border-radius: 8px;
-      background: var(--green);
+      background: linear-gradient(135deg, var(--red), var(--green));
       color: white;
       display: grid;
       place-items: center;
@@ -68,9 +68,8 @@
     .badge {
       font-size: 0.75rem;
       font-weight: 600;
-      color: var(--red);
-      background: #fde8ec;
-      border: 1px solid #f7c2cc;
+      color: var(--white);
+      background: var(--red);
       border-radius: 999px;
       padding: 6px 12px;
     }
@@ -90,7 +89,7 @@
     }
 
     .hero-card, .donate-card {
-      background: var(--card);
+      background: var(--white);
       border: 1px solid var(--border);
       border-radius: 18px;
       box-shadow: var(--shadow);
@@ -98,25 +97,133 @@
     }
 
     .hero-art {
-      height: 280px;
+      height: 300px;
       background:
-        linear-gradient(135deg, rgba(196, 30, 58, 0.85), rgba(2, 169, 92, 0.75)),
-        repeating-linear-gradient(
-          -45deg,
-          transparent,
-          transparent 10px,
-          rgba(255,255,255,0.05) 10px,
-          rgba(255,255,255,0.05) 20px
-        );
+        linear-gradient(160deg, #ffffff 0%, #f3faf5 45%, #fff5f6 100%);
       display: grid;
       place-items: center;
       position: relative;
+      border-bottom: 4px solid;
+      border-image: linear-gradient(90deg, var(--red), var(--white), var(--green)) 1;
     }
 
-    .dress {
-      font-size: 6rem;
-      filter: drop-shadow(0 10px 20px rgba(0,0,0,0.25));
+    .outfit {
+      position: relative;
+      width: 150px;
+      height: 220px;
       animation: floaty 3s ease-in-out infinite;
+      filter: drop-shadow(0 14px 22px rgba(20, 35, 26, 0.2));
+    }
+
+    .jacket {
+      position: absolute;
+      inset: 36px 18px 0;
+      background: linear-gradient(180deg, #145c34 0%, #0b6b3a 55%, #08532d 100%);
+      border-radius: 18px 18px 10px 10px;
+      clip-path: polygon(8% 0, 92% 0, 100% 100%, 0 100%);
+    }
+
+    .lapel-left,
+    .lapel-right {
+      position: absolute;
+      top: 42px;
+      width: 34px;
+      height: 78px;
+      background: #093f24;
+    }
+
+    .lapel-left {
+      left: 42px;
+      clip-path: polygon(100% 0, 0 18%, 28% 100%, 100% 72%);
+    }
+
+    .lapel-right {
+      right: 42px;
+      clip-path: polygon(0 0, 100% 18%, 72% 100%, 0 72%);
+    }
+
+    .shirt {
+      position: absolute;
+      top: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 38px;
+      height: 90px;
+      background: var(--white);
+      border-radius: 4px;
+    }
+
+    .tie {
+      position: absolute;
+      top: 48px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 16px;
+      height: 92px;
+      background: linear-gradient(180deg, var(--red) 0%, #a31830 100%);
+      clip-path: polygon(50% 0, 100% 14%, 68% 100%, 32% 100%, 0 14%);
+    }
+
+    .tie-knot {
+      position: absolute;
+      top: 42px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 20px;
+      height: 16px;
+      background: var(--red-dark);
+      border-radius: 3px;
+    }
+
+    .pocket-square {
+      position: absolute;
+      top: 78px;
+      right: 34px;
+      width: 18px;
+      height: 10px;
+      background: var(--white);
+      border-radius: 2px;
+      box-shadow: inset 0 -2px 0 var(--red);
+    }
+
+    .buttons {
+      position: absolute;
+      top: 120px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: grid;
+      gap: 10px;
+    }
+
+    .buttons span {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #d4af37;
+      box-shadow: 0 0 0 2px rgba(255,255,255,0.25);
+    }
+
+    .head {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: #e8b894;
+      box-shadow: inset -4px -4px 0 rgba(0,0,0,0.08);
+    }
+
+    .hair {
+      position: absolute;
+      top: -2px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 48px;
+      height: 22px;
+      background: #2a211c;
+      border-radius: 20px 20px 8px 8px;
     }
 
     @keyframes floaty {
@@ -129,22 +236,25 @@
       inset: 0;
       pointer-events: none;
       background-image:
-        radial-gradient(2px 2px at 20% 30%, white, transparent),
-        radial-gradient(2px 2px at 60% 70%, white, transparent),
-        radial-gradient(1.5px 1.5px at 80% 20%, white, transparent),
-        radial-gradient(2px 2px at 40% 80%, white, transparent),
-        radial-gradient(1px 1px at 10% 60%, white, transparent);
-      opacity: 0.7;
+        radial-gradient(2px 2px at 18% 24%, #fff, transparent),
+        radial-gradient(2px 2px at 62% 68%, #fff, transparent),
+        radial-gradient(1.5px 1.5px at 82% 18%, #fff, transparent),
+        radial-gradient(2px 2px at 40% 82%, #fff, transparent),
+        radial-gradient(1px 1px at 12% 58%, #fff, transparent),
+        radial-gradient(2px 2px at 74% 42%, rgba(196,30,58,0.35), transparent),
+        radial-gradient(2px 2px at 28% 46%, rgba(11,107,58,0.35), transparent);
+      opacity: 0.9;
     }
 
     .content { padding: 28px; }
 
     h1 {
       font-family: "Fraunces", Georgia, serif;
-      font-size: clamp(1.6rem, 3vw, 2.1rem);
+      font-size: clamp(1.55rem, 3vw, 2.05rem);
       line-height: 1.2;
       letter-spacing: -0.02em;
       margin-bottom: 12px;
+      color: var(--ink);
     }
 
     .meta {
@@ -155,10 +265,10 @@
 
     .story p {
       margin-bottom: 14px;
-      color: #292524;
+      color: #24362c;
     }
 
-    .story strong { color: var(--ink); }
+    .story strong { color: var(--red); }
 
     .tags {
       display: flex;
@@ -170,10 +280,17 @@
     .tag {
       font-size: 0.78rem;
       font-weight: 600;
-      color: var(--muted);
-      background: #f5f5f4;
+      color: var(--green);
+      background: #eaf6ef;
+      border: 1px solid #cfe6d8;
       border-radius: 999px;
       padding: 6px 10px;
+    }
+
+    .tag.red {
+      color: var(--red);
+      background: #fdecef;
+      border-color: #f3c8d1;
     }
 
     .donate-card { padding: 24px; position: sticky; top: 20px; }
@@ -183,6 +300,7 @@
       font-size: 2rem;
       font-weight: 700;
       letter-spacing: -0.03em;
+      color: var(--green);
     }
 
     .goal {
@@ -193,23 +311,19 @@
 
     .bar {
       height: 10px;
-      background: #e7e5e4;
+      background: #e8f0eb;
       border-radius: 999px;
       overflow: hidden;
       margin-bottom: 10px;
+      border: 1px solid var(--border);
     }
 
     .bar > span {
       display: block;
       height: 100%;
-      width: 68%;
-      background: linear-gradient(90deg, var(--green), #34d399);
+      width: 0%;
+      background: linear-gradient(90deg, var(--red), var(--green));
       border-radius: inherit;
-      animation: fill 1.2s ease-out;
-    }
-
-    @keyframes fill {
-      from { width: 0; }
     }
 
     .stats {
@@ -229,26 +343,35 @@
 
     .amounts button {
       border: 1.5px solid var(--border);
-      background: white;
+      background: var(--white);
       border-radius: 10px;
       padding: 12px 0;
       font-weight: 700;
       cursor: pointer;
       font-family: inherit;
       transition: 0.15s ease;
+      color: var(--ink);
     }
 
     .amounts button:hover,
     .amounts button.active {
-      border-color: var(--green);
-      background: #ecfdf5;
-      color: var(--green-dark);
+      border-color: var(--red);
+      background: #fff5f6;
+      color: var(--red);
+    }
+
+    .cap {
+      font-size: 0.8rem;
+      color: var(--red);
+      font-weight: 600;
+      margin-bottom: 12px;
+      text-align: center;
     }
 
     .donate-btn {
       width: 100%;
       border: none;
-      background: var(--green);
+      background: linear-gradient(90deg, var(--red), var(--green));
       color: white;
       font-weight: 700;
       font-size: 1.05rem;
@@ -259,7 +382,7 @@
       transition: 0.15s ease;
     }
 
-    .donate-btn:hover { background: var(--green-dark); transform: translateY(-1px); }
+    .donate-btn:hover { filter: brightness(0.95); transform: translateY(-1px); }
 
     .fineprint {
       margin-top: 14px;
@@ -273,8 +396,9 @@
       margin-top: 14px;
       padding: 12px;
       border-radius: 10px;
-      background: #ecfdf5;
-      color: var(--green-dark);
+      background: #eaf6ef;
+      color: var(--green);
+      border: 1px solid #cfe6d8;
       font-weight: 600;
       font-size: 0.9rem;
       text-align: center;
@@ -298,89 +422,103 @@
       <div class="logo-mark">G</div>
       GoFundDress
     </div>
-    <div class="badge">🎄 Christmas Emergency</div>
+    <div class="badge">🎄 Mens Christmas Fit</div>
   </header>
 
   <main class="wrap">
     <section class="hero-card">
       <div class="hero-art">
         <div class="snow"></div>
-        <div class="dress" aria-hidden="true">👗</div>
+        <div class="outfit" aria-hidden="true">
+          <div class="head"></div>
+          <div class="hair"></div>
+          <div class="jacket"></div>
+          <div class="lapel-left"></div>
+          <div class="lapel-right"></div>
+          <div class="shirt"></div>
+          <div class="tie-knot"></div>
+          <div class="tie"></div>
+          <div class="pocket-square"></div>
+          <div class="buttons"><span></span><span></span><span></span></div>
+        </div>
       </div>
       <div class="content">
-        <h1>Help Shubham Secure a Christmas Party Dress</h1>
-        <p class="meta">Organized by Friends of Shubham · Fashion Crisis Division</p>
+        <h1>Help Shubham Buy a Mens Christmas Party Dress</h1>
+        <p class="meta">Organized by Friends of Shubham · Formalwear Crisis Division</p>
         <div class="story">
           <p>
-            The Christmas party is coming. The vibes are locked. The playlist is ready.
-            There is only one missing piece: <strong>Shubham needs a dress</strong>.
+            The Christmas party is locked in. Red, green, and white energy only.
+            One problem remains: <strong>Shubham needs a mens dress for the night</strong>.
           </p>
           <p>
-            This is not a want. This is infrastructure. Without community support,
-            we risk a serious underdressed situation and possible holiday morale damage.
+            Think sharp jacket, clean shirt, holiday-ready presence.
+            Without community funding, this fit does not leave the hanger.
           </p>
           <p>
-            Every dollar goes straight to the dress budget. Sequins optional.
-            Main-character energy mandatory. Thank you for your service.
+            Pool small. Cap is real. Max per donation is $5. Every dollar goes to the dress budget.
           </p>
         </div>
         <div class="tags">
-          <span class="tag">#ChristmasParty</span>
-          <span class="tag">#DressEmergency</span>
-          <span class="tag">#ShubhamEra</span>
-          <span class="tag">#PoolMoneyBuyClothes</span>
+          <span class="tag red">#ChristmasParty</span>
+          <span class="tag">#MensDress</span>
+          <span class="tag red">#RedGreenWhite</span>
+          <span class="tag">#MaxFiveBucks</span>
         </div>
       </div>
     </section>
 
     <aside class="donate-card">
-      <div class="raised">$340 raised</div>
-      <div class="goal">of $500 goal</div>
+      <div class="raised">$0 raised</div>
+      <div class="goal">of $100 goal</div>
       <div class="bar"><span></span></div>
       <div class="stats">
-        <span>68% funded</span>
-        <span>27 donors</span>
+        <span>0% funded</span>
+        <span>0 donors</span>
         <span>4 days left</span>
       </div>
 
+      <p class="cap">Max donation: $5</p>
+
       <div class="amounts" id="amounts">
-        <button type="button" data-amt="5">$5</button>
-        <button type="button" data-amt="10" class="active">$10</button>
-        <button type="button" data-amt="25">$25</button>
-        <button type="button" data-amt="50">$50</button>
+        <button type="button" data-amt="1">$1</button>
+        <button type="button" data-amt="2">$2</button>
+        <button type="button" data-amt="3">$3</button>
+        <button type="button" data-amt="5" class="active">$5</button>
       </div>
 
-      <button class="donate-btn" id="donate">Donate $10 to the Dress</button>
-      <div class="toast" id="toast">Donation noted. Dress acquisition protocol advancing. 💅</div>
+      <button class="donate-btn" id="donate">Donate $5 to the Dress</button>
+      <div class="toast" id="toast">Donation noted. Dress acquisition protocol advancing.</div>
       <p class="fineprint">
         This is a parody page for fun. No real payments are processed here.
-        Send Shubham Venmo/CashApp/Zelle in real life.
+        Send Shubham Venmo/CashApp/Zelle in real life. Cap stays at $5.
       </p>
     </aside>
   </main>
 
   <p class="footer">
-    Not affiliated with GoFundMe. Built for comedy, Christmas, and Shubham’s wardrobe.
+    Not affiliated with GoFundMe. Built for comedy, Christmas, and Shubham’s mens dress fund.
   </p>
 
   <script>
     const buttons = document.querySelectorAll("#amounts button");
     const donate = document.getElementById("donate");
     const toast = document.getElementById("toast");
-    let amount = 10;
+    const MAX = 5;
+    let amount = 5;
 
     buttons.forEach((btn) => {
       btn.addEventListener("click", () => {
         buttons.forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
-        amount = Number(btn.dataset.amt);
+        amount = Math.min(Number(btn.dataset.amt), MAX);
         donate.textContent = `Donate $${amount} to the Dress`;
       });
     });
 
     donate.addEventListener("click", () => {
+      const gift = Math.min(amount, MAX);
       toast.classList.add("show");
-      toast.textContent = `$${amount} emotional support logged. Now Venmo Shubham for real.`;
+      toast.textContent = `$${gift} logged for the mens Christmas dress. Cap honored. Venmo Shubham for real.`;
     });
   </script>
 </body>
