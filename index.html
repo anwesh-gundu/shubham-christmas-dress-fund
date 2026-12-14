@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Help Shubham Buy a Christmas Dress</title>
+  <meta name="description" content="Official unofficial Christmas dress emergency fund for Shubham." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f3ee;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --card: #ffffff;
+      --green: #02a95c;
+      --green-dark: #028a4c;
+      --red: #c41e3a;
+      --gold: #d4a017;
+      --border: #e7e5e4;
+      --shadow: 0 12px 40px rgba(28, 25, 23, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "DM Sans", system-ui, sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(196, 30, 58, 0.08), transparent 35%),
+        radial-gradient(circle at 90% 0%, rgba(2, 169, 92, 0.1), transparent 30%),
+        linear-gradient(180deg, #fff 0%, var(--bg) 220px);
+      color: var(--ink);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 18px 20px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+    }
+
+    .logo-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--green);
+      color: white;
+      display: grid;
+      place-items: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--red);
+      background: #fde8ec;
+      border: 1px solid #f7c2cc;
+      border-radius: 999px;
+      padding: 6px 12px;
+    }
+
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 8px 20px 64px;
+      display: grid;
+      grid-template-columns: 1.4fr 0.9fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    @media (max-width: 800px) {
+      .wrap { grid-template-columns: 1fr; }
+    }
+
+    .hero-card, .donate-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hero-art {
+      height: 280px;
+      background:
+        linear-gradient(135deg, rgba(196, 30, 58, 0.85), rgba(2, 169, 92, 0.75)),
+        repeating-linear-gradient(
+          -45deg,
+          transparent,
+          transparent 10px,
+          rgba(255,255,255,0.05) 10px,
+          rgba(255,255,255,0.05) 20px
+        );
+      display: grid;
+      place-items: center;
+      position: relative;
+    }
+
+    .dress {
+      font-size: 6rem;
+      filter: drop-shadow(0 10px 20px rgba(0,0,0,0.25));
+      animation: floaty 3s ease-in-out infinite;
+    }
+
+    @keyframes floaty {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .snow {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(2px 2px at 20% 30%, white, transparent),
+        radial-gradient(2px 2px at 60% 70%, white, transparent),
+        radial-gradient(1.5px 1.5px at 80% 20%, white, transparent),
+        radial-gradient(2px 2px at 40% 80%, white, transparent),
+        radial-gradient(1px 1px at 10% 60%, white, transparent);
+      opacity: 0.7;
+    }
+
+    .content { padding: 28px; }
+
+    h1 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: clamp(1.6rem, 3vw, 2.1rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+
+    .story p {
+      margin-bottom: 14px;
+      color: #292524;
+    }
+
+    .story strong { color: var(--ink); }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: #f5f5f4;
+      border-radius: 999px;
+      padding: 6px 10px;
+    }
+
+    .donate-card { padding: 24px; position: sticky; top: 20px; }
+
+    .raised {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+
+    .goal {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 4px 0 14px;
+    }
+
+    .bar {
+      height: 10px;
+      background: #e7e5e4;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    .bar > span {
+      display: block;
+      height: 100%;
+      width: 68%;
+      background: linear-gradient(90deg, var(--green), #34d399);
+      border-radius: inherit;
+      animation: fill 1.2s ease-out;
+    }
+
+    @keyframes fill {
+      from { width: 0; }
+    }
+
+    .stats {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .amounts {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .amounts button {
+      border: 1.5px solid var(--border);
+      background: white;
+      border-radius: 10px;
+      padding: 12px 0;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: 0.15s ease;
+    }
+
+    .amounts button:hover,
+    .amounts button.active {
+      border-color: var(--green);
+      background: #ecfdf5;
+      color: var(--green-dark);
+    }
+
+    .donate-btn {
+      width: 100%;
+      border: none;
+      background: var(--green);
+      color: white;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 14px 16px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: 0.15s ease;
+    }
+
+    .donate-btn:hover { background: var(--green-dark); transform: translateY(-1px); }
+
+    .fineprint {
+      margin-top: 14px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .toast {
+      display: none;
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 10px;
+      background: #ecfdf5;
+      color: var(--green-dark);
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    .toast.show { display: block; }
+
+    .footer {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 20px 40px;
+      color: var(--muted);
+      font-size: 0.8rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">
+      <div class="logo-mark">G</div>
+      GoFundDress
+    </div>
+    <div class="badge">🎄 Christmas Emergency</div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero-card">
+      <div class="hero-art">
+        <div class="snow"></div>
+        <div class="dress" aria-hidden="true">👗</div>
+      </div>
+      <div class="content">
+        <h1>Help Shubham Secure a Christmas Party Dress</h1>
+        <p class="meta">Organized by Friends of Shubham · Fashion Crisis Division</p>
+        <div class="story">
+          <p>
+            The Christmas party is coming. The vibes are locked. The playlist is ready.
+            There is only one missing piece: <strong>Shubham needs a dress</strong>.
+          </p>
+          <p>
+            This is not a want. This is infrastructure. Without community support,
+            we risk a serious underdressed situation and possible holiday morale damage.
+          </p>
+          <p>
+            Every dollar goes straight to the dress budget. Sequins optional.
+            Main-character energy mandatory. Thank you for your service.
+          </p>
+        </div>
+        <div class="tags">
+          <span class="tag">#ChristmasParty</span>
+          <span class="tag">#DressEmergency</span>
+          <span class="tag">#ShubhamEra</span>
+          <span class="tag">#PoolMoneyBuyClothes</span>
+        </div>
+      </div>
+    </section>
+
+    <aside class="donate-card">
+      <div class="raised">$340 raised</div>
+      <div class="goal">of $500 goal</div>
+      <div class="bar"><span></span></div>
+      <div class="stats">
+        <span>68% funded</span>
+        <span>27 donors</span>
+        <span>4 days left</span>
+      </div>
+
+      <div class="amounts" id="amounts">
+        <button type="button" data-amt="5">$5</button>
+        <button type="button" data-amt="10" class="active">$10</button>
+        <button type="button" data-amt="25">$25</button>
+        <button type="button" data-amt="50">$50</button>
+      </div>
+
+      <button class="donate-btn" id="donate">Donate $10 to the Dress</button>
+      <div class="toast" id="toast">Donation noted. Dress acquisition protocol advancing. 💅</div>
+      <p class="fineprint">
+        This is a parody page for fun. No real payments are processed here.
+        Send Shubham Venmo/CashApp/Zelle in real life.
+      </p>
+    </aside>
+  </main>
+
+  <p class="footer">
+    Not affiliated with GoFundMe. Built for comedy, Christmas, and Shubham’s wardrobe.
+  </p>
+
+  <script>
+    const buttons = document.querySelectorAll("#amounts button");
+    const donate = document.getElementById("donate");
+    const toast = document.getElementById("toast");
+    let amount = 10;
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        buttons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        amount = Number(btn.dataset.amt);
+        donate.textContent = `Donate $${amount} to the Dress`;
+      });
+    });
+
+    donate.addEventListener("click", () => {
+      toast.classList.add("show");
+      toast.textContent = `$${amount} emotional support logged. Now Venmo Shubham for real.`;
+    });
+  </script>
+</body>
+</html>
